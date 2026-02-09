@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sony – Demo Homepage</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #111;
+        }
+
+        /* HEADER */
+        header {
+            background: #000;
+            color: #fff;
+            padding: 14px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 26px;
+            letter-spacing: 3px;
+        }
+
+        nav a {
+            color: #ccc;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(to right, #c94b4b, #4b134f);
+            height: 420px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 40px;
+            color: white;
+        }
+
+        .hero-text {
+            max-width: 450px;
+        }
+
+        .hero-text h2 {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .hero img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        /* NEWS STRIP */
+        .news-strip {
+            background: #fff;
+            padding: 15px 40px;
+            font-size: 14px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* PRODUCTS */
+        .products {
+            padding: 40px;
+        }
+
+        .products h3 {
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .card h4 {
+            font-size: 16px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #000;
+            color: #aaa;
+            padding: 20px;
+            text-align: center;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SONY</h1>
+    <nav>
+        <a href="#">Products</a>
+        <a href="#">Technology</a>
+        <a href="#">Design</a>
+        <a href="#">Careers</a>
+        <a href="#">Support</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Meet our new LinkBuds Fit</h2>
+        <p>
+            Experience immersive sound, seamless comfort,
+            and a modern design built for everyday life.
+        </p>
+    </div>
+
+    <img src="https://via.placeholder.com/300x300?text=Product+Image" alt="Product">
+</section>
+
+<div class="news-strip">
+    <strong>Latest News:</strong>
+    Sony expands its technology innovations across entertainment and electronics.
+</div>
+
+<section class="products">
+    <h3>Featured Products</h3>
+
+    <div class="product-grid">
+        <div class="card">
+            <img src="https://via.
